@@ -1,0 +1,6 @@
+{
+  "plugin.manageengine-dns.name": "ManageEngine CloudDNS",
+  "plugin.manageengine-dns.description": "ACME DNS-01 via ManageEngine CloudDNS.",
+  "plugin.manageengine-dns.access.clientId": "Client ID",
+  "plugin.manageengine-dns.access.clientSecret": "Client Secret"
+}

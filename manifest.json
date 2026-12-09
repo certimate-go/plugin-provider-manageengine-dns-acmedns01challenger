@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "manageengine-dns",
+  "access_provider_type": "manageengine-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "manageengine-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.manageengine-dns.name",
+  "description": "ACME DNS-01 via ManageEngine CloudDNS."
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "manageengine-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "clientId",
+        "valueType": "text",
+        "labelKey": "plugin.manageengine-dns.access.clientId",
+        "required": true
+      },
+      {
+        "name": "clientSecret",
+        "valueType": "secret",
+        "labelKey": "plugin.manageengine-dns.access.clientSecret",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

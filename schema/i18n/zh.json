@@ -1,0 +1,6 @@
+{
+  "plugin.manageengine-dns.name": "ManageEngine CloudDNS",
+  "plugin.manageengine-dns.description": "通过 ManageEngine CloudDNS 完成 ACME DNS-01 验证。",
+  "plugin.manageengine-dns.access.clientId": "客户端 ID",
+  "plugin.manageengine-dns.access.clientSecret": "客户端 密钥"
+}
